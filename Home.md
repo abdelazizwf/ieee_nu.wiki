@@ -89,6 +89,7 @@ ___
   ```json
   {
     "id": "user's id",
+    "is_staff": "True or False",
     "email": "user's email",
     "full_name": "`first_name` + ' ' + `last_name`",
     "phone_number": "user's phone number",
